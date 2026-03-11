@@ -1,4 +1,4 @@
-# acecom
+# Deep Learning Lectures
 
 Educational deep learning notebooks — from first principles to frontier architectures.
 
